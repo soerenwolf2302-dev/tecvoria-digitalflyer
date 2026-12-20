@@ -1,14 +1,24 @@
 # TECVORIA Digital Studio
 
-Fiktive Agenturwebsite als Arbeitsprobe von TECVORIA Technologies. KI-unterstützt erstellt; keine echten Kundenreferenzen.
+**Arbeitsprobe für Webdesign, Frontend-Entwicklung und DevOps**
+
+[![Digital Studio CI](https://github.com/soerenwolf2302-dev/tecvoria-digitalflyer/actions/workflows/digital-studio-ci.yml/badge.svg)](https://github.com/soerenwolf2302-dev/tecvoria-digitalflyer/actions/workflows/digital-studio-ci.yml)
+
+Fiktive Agenturwebsite, KI-unterstützt erstellt für TECVORIA Technologies. Keine echten Kundenreferenzen.
 
 ## Funktionen
-Responsive Layout, Projektfilter, Hell-/Dunkelmodus, native Formularvalidierung ohne Datenübertragung, reduzierte Animationen bei entsprechender Systemeinstellung, semantisches HTML und SEO-Metadaten.
+- Responsives Layout mit eigenständigen CSS-Grafiken
+- Interaktives Projektportfolio und Hell-/Dunkelmodus
+- Kontaktformular mit nativer Validierung, ohne Versand oder Speicherung
+- Semantisches HTML, SEO-Metadaten, Tastaturfokus und reduzierte Animationen
 
 ## Lokal starten
-Im Ordner `digital-studio` die Datei `index.html` öffnen oder `python -m http.server 8000` ausführen. Keine Abhängigkeiten.
+Die Datei index.html im Ordner digital-studio öffnen. Keine Laufzeitabhängigkeiten.
 
-## Prüfung
-`node --check app.js` prüft die JavaScript-Syntax. Browser- und Accessibility-Tests sind noch durchzuführen. Kein produktiver Formularversand.
+## Qualitätssicherung
+GitHub Actions prüft JavaScript-Syntax, statische Anforderungen und Chromium-Browserverhalten bei 390, 768 und 1440 Pixeln. [Erfolgreicher Testlauf](https://github.com/soerenwolf2302-dev/tecvoria-digitalflyer/actions/runs/50678970592).
+
+## Veröffentlichung
+Der Ordner kann auf jedem statischen Webserver bereitgestellt werden. GitHub Pages ist nicht als verfügbar bestätigt. Bestehende Flyer-Konfiguration nicht verändern.
 
 © 2026 TECVORIA Technologies. Alle Rechte vorbehalten.
