@@ -1,0 +1,22 @@
+name: Digital Studio CI
+on:
+  push:
+    paths:
+      - 'digital-studio/**'
+      - '.github/workflows/digital-studio-ci.yml'
+  pull_request:
+    paths:
+      - 'digital-studio/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check digital-studio/app.js
+      - run: node digital-studio/tests/check.mjs
